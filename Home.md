@@ -1,4 +1,3 @@
-Welcome to the docker wiki!
 #برای نصب از روی .yml
 
 docker-compose up -d --build
